@@ -1,0 +1,39 @@
+[
+  {
+    "id": 10,
+    "type": "PipeWire:Interface:Metadata",
+    "props": {
+      "metadata.name": "default"
+    },
+    "metadata": [
+      {
+        "subject": 0,
+        "key": "default.configured.audio.sink",
+        "type": "Spa:String:JSON",
+        "value": "{\"name\":\"sink with spaces and \\\"quotes\\\"\"}"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "type": "PipeWire:Interface:Node",
+    "info": {
+      "props": {
+        "media.class": "Audio/Sink",
+        "node.name": "sink with spaces and \"quotes\"",
+        "node.description": "USB DAC \"Studio\" Pro"
+      }
+    }
+  },
+  {
+    "id": 21,
+    "type": "PipeWire:Interface:Node",
+    "info": {
+      "props": {
+        "media.class": "Audio/Source",
+        "node.name": "desktop_audio_mic",
+        "node.description": "Desktop Audio Mic"
+      }
+    }
+  }
+]
